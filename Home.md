@@ -4,8 +4,8 @@ Welcome to the domspad.github.io wiki!
 
     workon peekpok
     make devserver
-in browser, use the prefix `http://127.0.0.1:8000/` to see develop version
-
+In browser, use the prefix `http://127.0.0.1:8000/` to see develop version.
+Be sure to comment out `SITEURL` variable in `pelicanconf.py` when developing (then turn back on when pushing new output to git repo), so that links won't take you to the actual website when developing
 
 ### in writing a new post : 
 
